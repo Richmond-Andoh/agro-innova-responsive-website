@@ -12,7 +12,7 @@
     margin: 0;
     background: #fff;
     color: theme('colors.ink');
-    font-family: theme('fontFamily.sans');
+    font-family: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
     line-height: 1.65;
   }
 
@@ -20,7 +20,7 @@
   h2,
   h3,
   h4 {
-    font-family: theme('fontFamily.display');
+    font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
     font-weight: 700;
     line-height: 1.15;
     letter-spacing: -0.035em;
@@ -96,7 +96,7 @@
         rgba(12, 47, 31, 0.78) 48%,
         rgba(9, 33, 22, 0.25) 100%
       ),
-      url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=2000&q=85')
+      url('/hero-poultry.jpg')
         center / cover no-repeat;
   }
 
@@ -126,7 +126,7 @@
   .impact-visual {
     background:
       linear-gradient(0deg, rgba(8, 39, 25, 0.16), rgba(8, 39, 25, 0.02)),
-      url('https://commons.wikimedia.org/wiki/Special:FilePath/Community_members_in_Ghana_(5926940653).jpg?width=1280')
+      url('/community-ghana.jpg')
         center / cover;
   }
 }
@@ -211,7 +211,7 @@
 .svc-card-index {
   padding-top: 5px;
   color: #9aa99d;
-  font-family: theme('fontFamily.display');
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -381,7 +381,7 @@
 
 .partner-wordmark {
   color: #405347;
-  font-family: theme('fontFamily.display');
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   font-size: clamp(13px, 1.25vw, 16px);
   font-weight: 800;
   line-height: 1.3;
